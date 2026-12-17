@@ -1,0 +1,7 @@
+# local ignores - adam-g-wood
+bin/
+*.test
+build/
+*.swp
+coverage/
+Thumbs.db
